@@ -1,6 +1,6 @@
 Welcome to the bitcointrade-sdk-go wiki!
 
-Response body based on gab https://github.com/Jeffail/gabs
+Response body based on gabs https://github.com/Jeffail/gabs
 ## Market
 
 ### GetBookOrders
